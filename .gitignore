@@ -1,0 +1,20 @@
+# Rust
+/engine/devmeter-engine/target/
+
+# .NET
+/backend/DevMeter.Api/bin/
+/backend/DevMeter.Api/obj/
+/tests/DevMeter.Api.Tests/bin/
+/tests/DevMeter.Api.Tests/obj/
+
+# Node / frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
